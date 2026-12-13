@@ -1,0 +1,46 @@
+# dependencies
+node_modules/
+
+# env & secrets
+.env
+*.local
+
+# build output
+dist/
+build/
+
+# scraper debug artifacts
+debug_page.html
+debug_screenshot.png
+
+# logs & os
+*.log
+.DS_Store
+
+# ---- added for GitHub publication ----
+# keep env templates, ignore every other env variant
+.env.*
+!.env.example
+
+# database dumps (contain real user data — never publish)
+backend/jobradar_*.sql
+*.dump
+*.sql.gz
+
+# scraper debug output (inspect.js)
+backend/src/scrapers/debug/
+
+# local tooling / scratch folders
+.claude/
+.agents/
+tmp/
+README.backup.md
+
+# editors & OS
+.vscode/
+.idea/
+Thumbs.db
+
+# logs & coverage
+npm-debug.log*
+coverage/

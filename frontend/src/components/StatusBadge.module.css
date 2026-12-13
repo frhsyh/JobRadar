@@ -1,0 +1,33 @@
+.badge {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+}
+
+.applied {
+  background: #F1ECFB;
+  color: var(--color-primary-dark);
+}
+
+.shortlisted {
+  background: #FDEFD9;
+  color: #C77E1A;
+}
+
+.interview {
+  background: #DCEBFB;
+  color: #2D6BB8;
+}
+
+.hired {
+  background: #DCF5EA;
+  color: #3D9C6E;
+}
+
+.rejected {
+  background: #FCE4E4;
+  color: var(--color-danger);
+}

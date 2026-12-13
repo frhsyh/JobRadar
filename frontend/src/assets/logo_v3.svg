@@ -1,0 +1,69 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+
+  <!-- Background rounded square -->
+  <rect x="4" y="4" width="248" height="248" rx="60" ry="60" fill="#7A3FE0"/>
+
+  <!-- ===== Puzzle pieces (2x2 grid with interlocking knobs) ===== -->
+  <!-- Grid: 64,64 to 192,192 (128x128), each cell 64x64, knob r=12 -->
+
+  <!-- Top-left: WHITE, knob protrudes right (into TR) and down (into BL) -->
+  <path fill="#FFFFFF" d="
+    M64,64
+    H128
+    V116
+    a12,12 0 0 0 0,24
+    V192
+    H64
+    Z
+  "/>
+
+  <!-- Top-right: WHITE/very light, has notch from TL knob on left side, knob protrudes down into BR -->
+  <path fill="#FFFFFF" d="
+    M128,64
+    H192
+    V128
+    H140
+    a12,12 0 0 1 0,24
+    H128
+    V116
+    a12,12 0 0 0 0,-24
+    Z
+  "/>
+
+  <!-- Bottom-left: MINT GREEN, notch from TL knob on top -->
+  <path fill="#A8E6CF" d="
+    M64,128
+    H128
+    V140
+    a12,12 0 0 1 24,0
+    V192
+    H64
+    Z
+  "/>
+
+  <!-- Bottom-right: LAVENDER, notches from TR knob (top) and BL knob (left) -->
+  <path fill="#C6B8F0" d="
+    M140,128
+    H192
+    V192
+    H128
+    V164
+    a12,12 0 0 0 12,0
+    Z
+  "/>
+
+  <!-- ===== Briefcase outline overlay ===== -->
+  <g fill="none" stroke="#7A3FE0" stroke-width="7" stroke-linejoin="round" stroke-linecap="round">
+    <!-- handle -->
+    <rect x="106" y="40" width="44" height="26" rx="8"/>
+    <!-- body -->
+    <rect x="58" y="62" width="140" height="134" rx="14"/>
+  </g>
+
+  <!-- ===== Person icon in top-left piece ===== -->
+  <circle cx="92" cy="92" r="13" fill="#7A3FE0"/>
+  <path d="M70,132
+           a22,22 0 0 1 44,0
+           Z" fill="#7A3FE0"/>
+
+</svg>

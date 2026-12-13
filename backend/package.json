@@ -1,0 +1,33 @@
+{
+  "name": "jobradar-backend",
+  "version": "1.0.0",
+  "description": "JobRadar API — job aggregation, rule-based recommender, and Telegram bot.",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js",
+    "seed": "node src/scripts/seedJobs.js",
+    "migrate:raw-skills": "node src/scripts/migrateRawJobSkills.js",
+    "migrate:employment-preferences": "node src/scripts/migrateEmploymentPreferences.js",
+    "migrate:external-applications": "node src/scripts/migrateExternalApplicationTracking.js",
+    "migrate:duplicate-jobs": "node src/scripts/migrateDuplicateJobs.js",
+    "scrape": "node src/scrapers/runScraper.js",
+    "bot": "node src/bot/bot.js",
+    "notify": "node src/bot/notifyNewMatches.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mysql2": "^3.22.5",
+    "puppeteer": "^25.1.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2",
+    "telegraf": "^4.16.3"
+  }
+}

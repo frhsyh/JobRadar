@@ -1,0 +1,76 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Knob shapes used to create puzzle interlocks -->
+  </defs>
+
+  <!-- Background rounded square -->
+  <rect x="6" y="6" width="244" height="244" rx="58" ry="58" fill="#7B3FE4"/>
+
+  <!-- ===== Puzzle grid (4 pieces forming a square, centered) ===== -->
+  <!-- Grid area: x 48-208, y 48-208 (160x160), each piece 80x80, knob r=14 -->
+
+  <!-- Top-left piece: WHITE -->
+  <path fill="#FFFFFF" d="
+    M58,58
+    h70
+    v22
+    a14,14 0 0 0 0,28
+    v22
+    h-70
+    a8,8 0 0 1 -8,-8
+    v-56
+    a8,8 0 0 1 8,-8
+    z
+  "/>
+
+  <!-- Top-right piece: WHITE -->
+  <path fill="#FFFFFF" d="
+    M128,58
+    h70
+    a8,8 0 0 1 8,8
+    v56
+    a8,8 0 0 1 -8,8
+    h-70
+    v-22
+    a14,14 0 0 1 0,-28
+    z
+  "/>
+
+  <!-- Bottom-left piece: LIGHT GREEN -->
+  <path fill="#A6E3CB" d="
+    M58,128
+    h70
+    v22
+    a14,14 0 0 1 0,28
+    v22
+    h-62
+    a8,8 0 0 1 -8,-8
+    v-56
+    a8,8 0 0 1 8,-8
+    z
+  "/>
+
+  <!-- Bottom-right piece: LIGHT PURPLE -->
+  <path fill="#C9B6F2" d="
+    M128,128
+    h70
+    a8,8 0 0 1 8,8
+    v56
+    a8,8 0 0 1 -8,8
+    h-70
+    v-22
+    a14,14 0 0 0 0,-28
+    z
+  "/>
+
+  <!-- ===== Briefcase handle on top ===== -->
+  <rect x="108" y="34" width="40" height="24" rx="6" ry="6"
+        fill="none" stroke="#FFFFFF" stroke-width="8"/>
+
+  <!-- ===== Person icon in top-left piece ===== -->
+  <circle cx="93" cy="83" r="11" fill="#7B3FE4"/>
+  <path d="M75,118
+           a18,18 0 0 1 36,0
+           z" fill="#7B3FE4"/>
+
+</svg>
