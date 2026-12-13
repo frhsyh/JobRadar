@@ -400,7 +400,7 @@ These are planned ideas and are **not implemented yet**:
 
 ## Author
 
-**[Your Name]**: [Programme / University], [Year]
+**NUR FARAH AISYAH BINTI SHARUDIN**: Bachelor of Computer Science (Hons.) Netcentric Computing, Universiti Teknologi MARA (UiTM), 2027
 
 - GitHub: [@your-username](https://github.com/your-username)
 - LinkedIn: [linkedin.com/in/your-profile](https://www.linkedin.com/in/your-profile)
